@@ -1,0 +1,1 @@
+const n=t=>t*Math.PI/180;function i(t,a,s,h){const o=n(s-t),M=n(h-a),c=Math.sin(o/2)**2+Math.cos(n(t))*Math.cos(n(s))*Math.sin(M/2)**2;return 2*6371*Math.asin(Math.min(1,Math.sqrt(c)))}export{i as h};
